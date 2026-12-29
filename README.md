@@ -8,6 +8,9 @@ Wrap five presents, place them under the tree and hang the last stocking.
 
 **Play it:** https://five-gifts-eve.vercel.app
 
+
+![five-gifts-eve Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Three-stage flow** — wrap presents, place them under the tree, deliver the stocking.
